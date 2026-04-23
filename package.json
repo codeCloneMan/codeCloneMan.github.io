@@ -1,0 +1,14 @@
+{
+  "name": "vlang-learn",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "V语言学习教程 - 从零开始，循序渐进掌握V编程语言",
+  "scripts": {
+    "docs:dev": "vitepress dev",
+    "docs:build": "vitepress build",
+    "docs:preview": "vitepress preview"
+  },
+  "devDependencies": {
+    "vitepress": "^1.6.0"
+  }
+}

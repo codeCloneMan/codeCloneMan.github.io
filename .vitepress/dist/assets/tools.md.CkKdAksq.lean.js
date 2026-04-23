@@ -1,0 +1,1 @@
+import{_ as s,o as a,c as i,ag as n}from"./chunks/framework.DXGyWiRo.js";const g=JSON.parse('{"title":"工具与资源","description":"","frontmatter":{},"headers":[],"relativePath":"tools.md","filePath":"tools.md"}'),e={name:"tools.md"};function h(l,t,d,r,p,k){return a(),i("div",null,[...t[0]||(t[0]=[n("",25)])])}const F=s(e,[["render",h]]);export{g as __pageData,F as default};

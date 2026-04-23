@@ -1,0 +1,18 @@
+/* V语言品牌色定制 */
+:root {
+  --vp-brand-color: #5D7F99;
+  --vp-brand-color-dark: #4A6B82;
+  --vp-brand-color-darker: #3D5A6F;
+  --vp-button-brand-bg: #5D7F99;
+  --vp-button-brand-hover-bg: #4A6B82;
+}
+
+/* 首页Hero区域样式 */
+.VPHero .name {
+  color: var(--vp-brand-color);
+}
+
+/* 代码块样式优化 */
+.vitepress .language-v {
+  border-radius: 8px;
+}
